@@ -1,4 +1,3 @@
-Welcome to the flask-analytics wiki!
 
 Python unit test cheat sheet 
 * https://www.pythonsheets.com/notes/python-tests.html
